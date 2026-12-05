@@ -1,0 +1,11 @@
+Topics Covered:
+
+Imported Pandas library
+Loaded CSV dataset using read_csv()
+Viewed data using head()
+Checked dataset dimensions using shape
+Explored columns using columns
+Checked dataset information using info()
+Generated statistical summary using describe()
+Checked missing values using isnull().sum()
+Status: Completed
